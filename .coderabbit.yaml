@@ -1,0 +1,7 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+#
+# Repo A has its own file and does NOT set `inheritance: true`, so it does not
+# merge with central config. Only `profile` is set here; everything else falls
+# back to schema defaults, not to the central values.
+reviews:
+  profile: "assertive"
